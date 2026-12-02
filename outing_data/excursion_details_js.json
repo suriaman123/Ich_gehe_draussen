@@ -1,5 +1,168 @@
 [
   {
+    "slug": "soulfood-xi-pancake-und-milchreise",
+    "title": "SoulFood XI Pancake Und Milchreise",
+    "date": "2026-12-01",
+    "folder": "outing_data/excursion_details/SoulFood XI-Pancake und Milchreise_01.12.2026",
+    "cover": "cover.jpg",
+    "featured": false,
+    "archived": false,
+    "photos": [
+      "IMG_20261201_171634381.jpg",
+      "IMG_20261201_172745066.jpg",
+      "IMG_20261201_173242281.jpg",
+      "IMG_20261201_180244055.jpg",
+      "IMG_20261201_204611543.jpg"
+    ],
+    "videos": [],
+    "location": {
+      "lat": 50.2544559,
+      "lng": 10.9633196,
+      "label": "Cosmos, Coburg, Germany"
+    },
+    "locationQuery": "Cosmos, Coburg, Germany",
+    "thumbFolder": "outing_data/thumbs/SoulFood XI-Pancake und Milchreise_01.12.2026"
+  },
+  {
+    "slug": "mach-halt-2026",
+    "title": "Mach Halt! 2026",
+    "date": "2026-11-28",
+    "folder": "outing_data/excursion_details/Mach Halt! 2026_28.11.2026",
+    "cover": "cover.jpg",
+    "featured": false,
+    "archived": false,
+    "photos": [
+      "IMG_0833.WEBP",
+      "IMG_20261128_085425037.jpg",
+      "IMG_20261128_085430229.jpg",
+      "IMG_20261128_085441365.jpg",
+      "IMG_20261128_124258353.jpg",
+      "IMG_20261128_125122706.jpg",
+      "IMG_20261128_131315276.jpg",
+      "IMG_20261128_131322451.jpg",
+      "IMG_20261128_141636517.jpg",
+      "IMG_20261128_145423339.jpg",
+      "IMG_20261128_145450643.jpg",
+      "IMG_20261128_161013917.jpg",
+      "IMG_20261128_161344010.jpg",
+      "Snapchat-68492137.jpg",
+      "regina (1).jpg"
+    ],
+    "videos": [],
+    "locationQuery": "LAGARDE1 - Zentrum für Digitalisierung und Gründung, Bamberg, Germany",
+    "thumbFolder": "outing_data/thumbs/Mach Halt! 2026_28.11.2026"
+  },
+  {
+    "slug": "ai-breakfast-club",
+    "title": "AI Breakfast Club",
+    "date": "2026-11-24",
+    "folder": "outing_data/excursion_details/AI Breakfast Club_24.11.2026",
+    "cover": "cover.jpg",
+    "featured": false,
+    "archived": false,
+    "photos": [
+      "IMG_20261124_082330122.jpg"
+    ],
+    "videos": [],
+    "location": {
+      "lat": 50.2538308,
+      "lng": 10.9595954,
+      "label": "Alte Kühlhalle, Coburg, Germany"
+    },
+    "locationQuery": "Alte Kühlhalle, Coburg, Germany",
+    "thumbFolder": "outing_data/thumbs/AI Breakfast Club_24.11.2026"
+  },
+  {
+    "slug": "soulfood-x-nudelauflauf",
+    "title": "SoulFood X Nudelauflauf",
+    "date": "2026-11-24",
+    "folder": "outing_data/excursion_details/SoulFood X-Nudelauflauf_24.11.2026",
+    "cover": "cover.jpg",
+    "featured": false,
+    "archived": false,
+    "photos": [
+      "IMG_20261124_171207213.jpg",
+      "IMG_20261124_171643893.jpg",
+      "IMG_20261124_172826147.jpg",
+      "IMG_20261124_174122465.jpg"
+    ],
+    "videos": [],
+    "location": {
+      "lat": 50.2544559,
+      "lng": 10.9633196,
+      "label": "Cosmos, Coburg, Germany"
+    },
+    "locationQuery": "Cosmos, Coburg, Germany",
+    "attachments": [
+      "ab heute lyrics.txt"
+    ],
+    "thumbFolder": "outing_data/thumbs/SoulFood X-Nudelauflauf_24.11.2026"
+  },
+  {
+    "slug": "codeburg-hackathon",
+    "title": "Codeburg Hackathon",
+    "date": "2026-11-20",
+    "folder": "outing_data/excursion_details/Codeburg Hackathon_20.11.2026",
+    "cover": "cover.jpg",
+    "featured": false,
+    "archived": false,
+    "photos": [
+      "IMG_20261119_190153563.jpg",
+      "IMG_20261119_190157769.jpg",
+      "IMG_20261119_190245799.jpg",
+      "IMG_20261119_193649528.jpg",
+      "IMG_20261120_060738443.jpg",
+      "IMG_20261120_083644479.jpg",
+      "IMG_20261120_115157099.jpg",
+      "IMG_20261120_133826393.jpg",
+      "IMG_20261120_140831289.jpg",
+      "IMG_20261120_140836028.jpg",
+      "IMG_20261120_181924829.jpg",
+      "IMG_20261120_182518333.jpg",
+      "IMG_20261120_184951758.jpg",
+      "IMG_20261120_215436662.jpg",
+      "IMG_20261120_235254404.jpg",
+      "IMG_20261121_092506815.jpg",
+      "IMG_20261121_132328994.jpg",
+      "IMG_20261121_163119328.jpg",
+      "IMG_20261121_174325332.jpg",
+      "IMG_20261121_174341738.jpg",
+      "IMG_20261121_174404221.jpg",
+      "IMG_20261121_210637168.jpg",
+      "IMG_20261121_214912299.jpg",
+      "IMG_20261121_214916827.jpg",
+      "IMG_20261121_214925020.jpg",
+      "Snapchat-1652470952.jpg",
+      "Snapchat-855555801.jpg"
+    ],
+    "videos": [
+      "Snapchat-1089354115.mp4"
+    ],
+    "locationQuery": "Zukunft.Coburg.Digital, Rödental, Germany",
+    "thumbFolder": "outing_data/thumbs/Codeburg Hackathon_20.11.2026",
+    "videoPosters": {
+      "Snapchat-1089354115.mp4": "outing_data/thumbs/Codeburg Hackathon_20.11.2026/Snapchat-1089354115.mp4.poster.jpg"
+    }
+  },
+  {
+    "slug": "improv-night",
+    "title": "Improv Night",
+    "date": "2026-11-18",
+    "folder": "outing_data/excursion_details/Improv Night_18.11.2026",
+    "cover": "IMG_20261123_003657620.jpg",
+    "featured": false,
+    "archived": false,
+    "photos": [],
+    "videos": [],
+    "location": {
+      "lat": 50.2650615,
+      "lng": 10.9519648,
+      "label": "Hochschule Coburg, Germany"
+    },
+    "locationQuery": "Hochschule Coburg, Germany",
+    "thumbFolder": "outing_data/thumbs/Improv Night_18.11.2026"
+  },
+  {
     "slug": "utkarshs-birthday",
     "title": "Utkarshs Birthday",
     "date": "2026-11-14",
@@ -771,21 +934,6 @@
     "thumbFolder": "outing_data/thumbs/Creapolis Tour_17.09.2026"
   },
   {
-    "slug": "spp-direkt",
-    "title": "SPP Direkt",
-    "date": "2026-09-15",
-    "folder": "outing_data/excursion_details/SPP Direkt_15.09.2026",
-    "cover": "cover.jpg",
-    "featured": false,
-    "archived": false,
-    "photos": [
-      "spp direkt (1).jpg",
-      "spp direkt (2).jpg"
-    ],
-    "videos": [],
-    "thumbFolder": "outing_data/thumbs/SPP Direkt_15.09.2026"
-  },
-  {
     "slug": "soulfood-cosmos",
     "title": "SoulFood Cosmos",
     "date": "2026-09-15",
@@ -810,6 +958,21 @@
       "label": "Coburg"
     },
     "thumbFolder": "outing_data/thumbs/SoulFood-Cosmos_15.09.2026"
+  },
+  {
+    "slug": "spp-direkt",
+    "title": "SPP Direkt",
+    "date": "2026-09-15",
+    "folder": "outing_data/excursion_details/SPP Direkt_15.09.2026",
+    "cover": "cover.jpg",
+    "featured": false,
+    "archived": false,
+    "photos": [
+      "spp direkt (1).jpg",
+      "spp direkt (2).jpg"
+    ],
+    "videos": [],
+    "thumbFolder": "outing_data/thumbs/SPP Direkt_15.09.2026"
   },
   {
     "slug": "museum-night-cosmos",
