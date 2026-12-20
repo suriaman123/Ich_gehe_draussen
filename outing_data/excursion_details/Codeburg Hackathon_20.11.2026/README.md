@@ -1,4 +1,5 @@
-### Location: Zukunft.Coburg.Digital, Rödental, Germany
+### Location: 50.286593654230806, 11.022475806689215
+<!-- ### Location: Zukunft.Coburg.Digital, Rödental, Germany -->
 <!-- 20-21.11.2026 -->
 
 
@@ -343,5 +344,5 @@ The excursion was officially over.
 
 
 > **PS.** I wrote this entry on 26th November. By now, several details had already disappeared from my memory. I would have loved to document more of the conversations I had with Ester and Uday, but unfortunately, memory is not a particularly reliable storage system.
-
-I am correcting the grammar and completing the entry on 1st December 2026.
+>
+> I am correcting the grammar and completing the entry on 1st December 2026.

@@ -1,5 +1,226 @@
 [
   {
+    "slug": "soulfood-xii-christmas-cookies",
+    "title": "SoulFood XII Christmas Cookies",
+    "date": "2026-12-15",
+    "folder": "outing_data/excursion_details/SoulFood XII- Christmas Cookies_15.12.2026",
+    "cover": "cover.jpg",
+    "featured": false,
+    "archived": false,
+    "photos": [
+      "IMG_20261215_163423055.jpg",
+      "IMG_20261215_170538364.jpg",
+      "IMG_20261215_173338758.jpg",
+      "IMG_20261215_173602692.jpg",
+      "IMG_20261215_173606587.jpg",
+      "IMG_20261215_180748560.jpg",
+      "IMG_20261215_180755441.jpg",
+      "IMG_20261215_181834523.jpg",
+      "IMG_20261215_183214652.jpg"
+    ],
+    "videos": [],
+    "location": {
+      "lat": 50.2544559,
+      "lng": 10.9633196,
+      "label": "Cosmos, Coburg, Germany"
+    },
+    "locationQuery": "Cosmos, Coburg, Germany",
+    "thumbFolder": "outing_data/thumbs/SoulFood XII- Christmas Cookies_15.12.2026"
+  },
+  {
+    "slug": "erfurt-weihnachtsmarkt",
+    "title": "Erfurt Weihnachtsmarkt",
+    "date": "2026-12-14",
+    "folder": "outing_data/excursion_details/Erfurt Weihnachtsmarkt_14.12.2026",
+    "cover": "Cover.jpg",
+    "featured": false,
+    "archived": false,
+    "photos": [
+      "IMG_20261214_160458287.jpg",
+      "IMG_20261215_001802471.jpg"
+    ],
+    "videos": [],
+    "location": {
+      "lat": 50.9796172,
+      "lng": 11.0238817,
+      "label": "Altstadt, 99084 Erfurt, germany"
+    },
+    "locationQuery": "Altstadt, 99084 Erfurt, germany",
+    "thumbFolder": "outing_data/thumbs/Erfurt Weihnachtsmarkt_14.12.2026"
+  },
+  {
+    "slug": "impact26-hs-coburg",
+    "title": "IMPACT26 @HS COBURG",
+    "date": "2026-12-14",
+    "folder": "outing_data/excursion_details/IMPACT26 @HS COBURG_14.12.2026",
+    "cover": "IMG_20261214_135544814.jpg",
+    "featured": false,
+    "archived": false,
+    "photos": [
+      "IMG_20261214_141629932.jpg",
+      "IMG_20261214_142715474.jpg",
+      "IMG_20261214_145003463.jpg",
+      "IMG_20261215_102521931.jpg",
+      "IMG_20261215_103021208.jpg",
+      "IMG_20261215_105558358.jpg",
+      "IMG_20261215_133902510.jpg",
+      "IMG_20261215_135222352.jpg",
+      "IMG_20261215_141450791.jpg",
+      "IMG_20261215_144338144.jpg",
+      "IMG_20261215_155311738.jpg",
+      "IMG_20261215_155348357.jpg",
+      "IMG_20261216_100649091.jpg",
+      "IMG_20261216_102302112.jpg",
+      "IMG_20261216_102311046.jpg",
+      "IMG_20261216_110606365.jpg",
+      "IMG_20261216_133929317.jpg",
+      "IMG_20261216_141044059.jpg",
+      "IMG_20261216_141258005.jpg",
+      "IMG_20261216_141738869.jpg",
+      "IMG_20261216_145150330.jpg",
+      "IMG_20261216_151906198.jpg",
+      "IMG_20261216_152719392.jpg",
+      "IMG_20261216_152804611.jpg",
+      "IMG_20261216_154917124.jpg",
+      "IMG_20261216_205937191.jpg",
+      "IMG_20261217_135007313.jpg",
+      "IMG_20261217_143312007.jpg",
+      "IMG_20261217_152836701.jpg",
+      "IMG_20261217_152847210.jpg",
+      "IMG_20261217_153203213.jpg"
+    ],
+    "videos": [],
+    "location": {
+      "lat": 50.2650615,
+      "lng": 10.9519648,
+      "label": "Hochschule Coburg, Germany"
+    },
+    "locationQuery": "Hochschule Coburg, Germany",
+    "attachments": [
+      "Vorstellung Coburg als Energiesystem im Miniformat.pdf"
+    ],
+    "thumbFolder": "outing_data/thumbs/IMPACT26 @HS COBURG_14.12.2026"
+  },
+  {
+    "slug": "go-solution-space-workshop-hof",
+    "title": "GO! Solution Space Workshop @HOF",
+    "date": "2026-12-11",
+    "folder": "outing_data/excursion_details/GO!  Solution Space Workshop @HOF_11.12.2026",
+    "cover": "cover.png",
+    "featured": false,
+    "archived": false,
+    "photos": [
+      "1796996437103.png",
+      "IMG_20261211_053140543.jpg",
+      "IMG_20261211_112008708.jpg",
+      "IMG_20261211_125403093.jpg",
+      "IMG_20261211_140259643~2.jpg",
+      "IMG_20261211_143725862.jpg",
+      "IMG_20261211_151030326.jpg",
+      "IMG_20261211_153415861.jpg",
+      "IMG_20261211_173409805.jpg",
+      "IMG_20261212_160311206.jpg",
+      "Screenshot_20261211-072954.png",
+      "Screenshot_20261211-185859.png",
+      "Snapchat-465359431.jpg",
+      "file_00000000271c8210a52ac5dcb3aad8fc.png"
+    ],
+    "videos": [],
+    "location": {
+      "lat": 50.3252934,
+      "lng": 11.9405309,
+      "label": "Hochschule Hof, Germany"
+    },
+    "locationQuery": "Hochschule Hof, Germany",
+    "thumbFolder": "outing_data/thumbs/GO!  Solution Space Workshop @HOF_11.12.2026"
+  },
+  {
+    "slug": "creapolis-community-christmas",
+    "title": "CREAPOLIS Community Christmas",
+    "date": "2026-12-10",
+    "folder": "outing_data/excursion_details/CREAPOLIS Community Christmas_10.12.2026",
+    "cover": "cover.jpg",
+    "featured": false,
+    "archived": false,
+    "photos": [
+      "IMG_20261210_173416387.jpg",
+      "IMG_20261210_191332592.jpg",
+      "IMG_20261211_210812681.jpg",
+      "IMG_20261211_210915340.jpg"
+    ],
+    "videos": [],
+    "location": {
+      "lat": 50.2534978,
+      "lng": 10.9596264,
+      "label": "Creapolis, Schlachthofstraße 1, 96450 Coburg"
+    },
+    "locationQuery": "Creapolis, Schlachthofstraße 1, 96450 Coburg",
+    "thumbFolder": "outing_data/thumbs/CREAPOLIS Community Christmas_10.12.2026"
+  },
+  {
+    "slug": "get-into-advent-spirit-by-esg",
+    "title": "Get Into Advent Spirit By ESG",
+    "date": "2026-12-09",
+    "folder": "outing_data/excursion_details/Get into Advent Spirit by ESG_09.12.2026",
+    "cover": "cover.jpg",
+    "featured": false,
+    "archived": false,
+    "photos": [
+      "IMG-20261210-WA0003.jpg",
+      "IMG_20261209_202002915.jpg",
+      "IMG_20261209_204128938.jpg",
+      "IMG_20261209_205624705.jpg",
+      "IMG_20261209_213309484.jpg",
+      "IMG_20261209_234142787.jpg",
+      "IMG_20261210_000027263.jpg",
+      "IMG_20261212_160302752.jpg"
+    ],
+    "videos": [],
+    "location": {
+      "lat": 50.2680015,
+      "lng": 10.9448126,
+      "label": "Kirchengemeinde Katharina von Bora - Coburg"
+    },
+    "locationQuery": "Kirchengemeinde Katharina von Bora - Coburg",
+    "thumbFolder": "outing_data/thumbs/Get into Advent Spirit by ESG_09.12.2026"
+  },
+  {
+    "slug": "soulfood-xi-k-sesp-tzle",
+    "title": "SoulFood XI Käsespätzle",
+    "date": "2026-12-08",
+    "folder": "outing_data/excursion_details/SoulFood XI-Käsespätzle_08.12.2026",
+    "cover": "cover.jpg",
+    "featured": false,
+    "archived": false,
+    "photos": [
+      "IMG_20261208_171736143.jpg",
+      "IMG_20261208_172548726.jpg",
+      "IMG_20261208_175035898.jpg",
+      "IMG_20261208_175141956.jpg",
+      "IMG_20261208_175312937.jpg",
+      "IMG_20261208_183439725.jpg",
+      "IMG_20261208_183441015.jpg",
+      "IMG_20261208_183527440.jpg",
+      "IMG_20261208_184517593.jpg",
+      "IMG_20261208_184519731.jpg",
+      "IMG_20261208_184755153.jpg",
+      "IMG_20261208_184825302.jpg"
+    ],
+    "videos": [
+      "VID_20261208_171557333.mp4"
+    ],
+    "location": {
+      "lat": 50.2544559,
+      "lng": 10.9633196,
+      "label": "Cosmos, Coburg, Germany"
+    },
+    "locationQuery": "Cosmos, Coburg, Germany",
+    "thumbFolder": "outing_data/thumbs/SoulFood XI-Käsespätzle_08.12.2026",
+    "videoPosters": {
+      "VID_20261208_171557333.mp4": "outing_data/thumbs/SoulFood XI-Käsespätzle_08.12.2026/VID_20261208_171557333.mp4.poster.jpg"
+    }
+  },
+  {
     "slug": "soulfood-xi-pancake-und-milchreise",
     "title": "SoulFood XI Pancake Und Milchreise",
     "date": "2026-12-01",
@@ -49,7 +270,15 @@
       "regina (1).jpg"
     ],
     "videos": [],
-    "locationQuery": "LAGARDE1 - Zentrum für Digitalisierung und Gründung, Bamberg, Germany",
+    "location": {
+      "lat": 49.9072724,
+      "lng": 10.9189738,
+      "label": "LAGARDE1, Bamberg, Germany"
+    },
+    "locationQuery": "LAGARDE1, Bamberg, Germany",
+    "attachments": [
+      "Transcript_MachHalt.txt"
+    ],
     "thumbFolder": "outing_data/thumbs/Mach Halt! 2026_28.11.2026"
   },
   {
@@ -70,6 +299,9 @@
       "label": "Alte Kühlhalle, Coburg, Germany"
     },
     "locationQuery": "Alte Kühlhalle, Coburg, Germany",
+    "attachments": [
+      "Transcript_24112026.txt"
+    ],
     "thumbFolder": "outing_data/thumbs/AI Breakfast Club_24.11.2026"
   },
   {
@@ -138,7 +370,12 @@
     "videos": [
       "Snapchat-1089354115.mp4"
     ],
-    "locationQuery": "Zukunft.Coburg.Digital, Rödental, Germany",
+    "location": {
+      "lat": 50.286593654230806,
+      "lng": 11.022475806689215
+    },
+    "locationQuery": "50.286593654230806, 11.022475806689215",
+    "placeName": "Coburger Straße 7, Rödental",
     "thumbFolder": "outing_data/thumbs/Codeburg Hackathon_20.11.2026",
     "videoPosters": {
       "Snapchat-1089354115.mp4": "outing_data/thumbs/Codeburg Hackathon_20.11.2026/Snapchat-1089354115.mp4.poster.jpg"

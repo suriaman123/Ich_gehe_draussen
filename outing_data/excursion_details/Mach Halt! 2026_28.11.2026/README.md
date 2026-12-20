@@ -1,4 +1,5 @@
-### Location: LAGARDE1 - Zentrum für Digitalisierung und Gründung, Bamberg, Germany
+### Location: LAGARDE1, Bamberg, Germany
+<!-- ### Location: LAGARDE1 - Zentrum für Digitalisierung und Gründung, Bamberg, Germany -->
 <!-- 28.11.2026 -->
 
 
