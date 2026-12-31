@@ -1,5 +1,61 @@
 [
   {
+    "slug": "weekend-n-s",
+    "title": "Weekend @N's",
+    "date": "2026-12-26",
+    "folder": "outing_data/excursion_details/Weekend @N's_26.12.2026",
+    "cover": "cover.jpg",
+    "featured": false,
+    "archived": false,
+    "photos": [
+      "IMG_20261226_134727814.jpg",
+      "IMG_20261227_002827201.jpg",
+      "IMG_20261227_230302287.jpg",
+      "IMG_20261227_232235429.jpg",
+      "IMG_20261228_154352035.jpg",
+      "IMG_20261228_165759434.jpg",
+      "Screenshot_20261231-080522.png",
+      "Snapchat-1243614018.jpg",
+      "Snapchat-1676226135.jpg",
+      "file_0000000085f891f4a6233413f2a32044.png",
+      "image_1b3b3cfa.jpg",
+      "image_2da653fe.jpg",
+      "image_f7c35d52.jpg"
+    ],
+    "videos": [],
+    "location": {
+      "lat": 50.1068182842303,
+      "lng": 11.459958874102483
+    },
+    "locationQuery": "50.1068182842303, 11.459958874102483",
+    "placeName": "Obere Stadt 15, Kulmbach",
+    "thumbFolder": "outing_data/thumbs/Weekend @N's_26.12.2026"
+  },
+  {
+    "slug": "christmas-eve-n-s",
+    "title": "Christmas Eve @N's",
+    "date": "2026-12-24",
+    "folder": "outing_data/excursion_details/Christmas Eve @N's_24.12.2026",
+    "cover": "cover.jpg",
+    "featured": false,
+    "archived": false,
+    "photos": [
+      "IMG_20261224_171604667.jpg",
+      "IMG_20261224_191205559.jpg",
+      "IMG_20261228_142803871.jpg",
+      "Screenshot_20261229-032807.png",
+      "Screenshot_20261229-032820.png"
+    ],
+    "videos": [],
+    "location": {
+      "lat": 50.1068182842303,
+      "lng": 11.459958874102483
+    },
+    "locationQuery": "50.1068182842303, 11.459958874102483",
+    "placeName": "Obere Stadt 15, Kulmbach",
+    "thumbFolder": "outing_data/thumbs/Christmas Eve @N's_24.12.2026"
+  },
+  {
     "slug": "soulfood-xii-christmas-cookies",
     "title": "SoulFood XII Christmas Cookies",
     "date": "2026-12-15",
@@ -37,26 +93,33 @@
     "archived": false,
     "photos": [
       "IMG_20261214_160458287.jpg",
-      "IMG_20261215_001802471.jpg"
+      "IMG_20261215_001802471.jpg",
+      "IMG_6143.PNG"
     ],
-    "videos": [],
+    "videos": [
+      "67810D98-9D25-4E1D-9953-AC07D71248BD.MP4"
+    ],
     "location": {
       "lat": 50.9796172,
       "lng": 11.0238817,
       "label": "Altstadt, 99084 Erfurt, germany"
     },
     "locationQuery": "Altstadt, 99084 Erfurt, germany",
-    "thumbFolder": "outing_data/thumbs/Erfurt Weihnachtsmarkt_14.12.2026"
+    "thumbFolder": "outing_data/thumbs/Erfurt Weihnachtsmarkt_14.12.2026",
+    "videoPosters": {
+      "67810D98-9D25-4E1D-9953-AC07D71248BD.MP4": "outing_data/thumbs/Erfurt Weihnachtsmarkt_14.12.2026/67810D98-9D25-4E1D-9953-AC07D71248BD.MP4.poster.jpg"
+    }
   },
   {
     "slug": "impact26-hs-coburg",
     "title": "IMPACT26 @HS COBURG",
     "date": "2026-12-14",
     "folder": "outing_data/excursion_details/IMPACT26 @HS COBURG_14.12.2026",
-    "cover": "IMG_20261214_135544814.jpg",
+    "cover": "cover.jpg",
     "featured": false,
     "archived": false,
     "photos": [
+      "IMG_20261214_135544814.jpg",
       "IMG_20261214_141629932.jpg",
       "IMG_20261214_142715474.jpg",
       "IMG_20261214_145003463.jpg",
@@ -82,7 +145,6 @@
       "IMG_20261216_152719392.jpg",
       "IMG_20261216_152804611.jpg",
       "IMG_20261216_154917124.jpg",
-      "IMG_20261216_205937191.jpg",
       "IMG_20261217_135007313.jpg",
       "IMG_20261217_143312007.jpg",
       "IMG_20261217_152836701.jpg",
@@ -1171,21 +1233,6 @@
     "thumbFolder": "outing_data/thumbs/Creapolis Tour_17.09.2026"
   },
   {
-    "slug": "spp-direkt",
-    "title": "SPP Direkt",
-    "date": "2026-09-15",
-    "folder": "outing_data/excursion_details/SPP Direkt_15.09.2026",
-    "cover": "cover.jpg",
-    "featured": false,
-    "archived": false,
-    "photos": [
-      "spp direkt (1).jpg",
-      "spp direkt (2).jpg"
-    ],
-    "videos": [],
-    "thumbFolder": "outing_data/thumbs/SPP Direkt_15.09.2026"
-  },
-  {
     "slug": "soulfood-cosmos",
     "title": "SoulFood Cosmos",
     "date": "2026-09-15",
@@ -1210,6 +1257,21 @@
       "label": "Coburg"
     },
     "thumbFolder": "outing_data/thumbs/SoulFood-Cosmos_15.09.2026"
+  },
+  {
+    "slug": "spp-direkt",
+    "title": "SPP Direkt",
+    "date": "2026-09-15",
+    "folder": "outing_data/excursion_details/SPP Direkt_15.09.2026",
+    "cover": "cover.jpg",
+    "featured": false,
+    "archived": false,
+    "photos": [
+      "spp direkt (1).jpg",
+      "spp direkt (2).jpg"
+    ],
+    "videos": [],
+    "thumbFolder": "outing_data/thumbs/SPP Direkt_15.09.2026"
   },
   {
     "slug": "museum-night-cosmos",
